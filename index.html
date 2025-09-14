@@ -1,0 +1,256 @@
+<!doctype html>
+<html>
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <aside id="simulados">
+            <!--
+            <div class="simulado" onclick="toggleSubmenu('simulado1')">Simulado 01</div>
+                <div class="submenu" id="simulado1">
+                <div onclick="select_option('s11')" id="s11" class="option">Dia 1</div>
+                <div onclick="select_option('s12')" id="s12" class="option">Dia 2</div>
+            </div>
+            -->
+
+            <div class="simulado" onclick="toggleSubmenu('simulado2')">Simulado 02</div>
+                <div class="submenu" id="simulado2">
+                <div onclick="select_option('s21')" id="s21" class="option">Dia 1</div>
+                <div onclick="select_option('s22')" id="s22" class="option">Dia 2</div>
+            </div>
+
+            <div class="simulado" onclick="toggleSubmenu('simulado3')">Simulado 03</div>
+                <div class="submenu" id="simulado3">
+                <div onclick="select_option('s31')" id="s31" class="option">Dia 1</div>
+                <div onclick="select_option('s32')" id="s32" class="option">Dia 2</div>
+            </div>
+
+            <div class="simulado" onclick="toggleSubmenu('simulado4')">Simulado 04</div>
+                <div class="submenu" id="simulado4">
+                <div onclick="select_option('s41')" id="s41" class="option">Dia 1</div>
+                <!--<div onclick="select_option('s42')" id="s42" class="option">Dia 2</div>-->
+            </div>
+        </aside>
+
+    <main>
+        <h1 id="alert">Escolha um simulado primeiro</h1>
+        <div id="corrector">
+            <h1 id="title">Coloque suas respostas</h1>
+            <div id="divisor">
+                <div class="p_side">
+                    <div class="side">
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="1" placeholder="1" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="2" placeholder="2" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="3" placeholder="3" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="4" placeholder="4" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="5" placeholder="5" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="6" placeholder="6" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="7" placeholder="7" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="8" placeholder="8" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="9" placeholder="9" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="10" placeholder="10" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="11" placeholder="11" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="12" placeholder="12" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="13" placeholder="13" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="14" placeholder="14" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="15" placeholder="15" />
+                    </div>
+                    <div class="side">
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="16" placeholder="16" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="17" placeholder="17" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="18" placeholder="18" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="19" placeholder="19" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="20" placeholder="20" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="21" placeholder="21" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="22" placeholder="22" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="23" placeholder="23" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="24" placeholder="24" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="25" placeholder="25" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="26" placeholder="26" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="27" placeholder="27" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="28" placeholder="28" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="29" placeholder="29" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="30" placeholder="30" />
+                    </div>
+                    <div class="side">
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="31" placeholder="31" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="32" placeholder="32" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="33" placeholder="33" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="34" placeholder="34" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="35" placeholder="35" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="36" placeholder="36" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="37" placeholder="37" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="38" placeholder="38" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="39" placeholder="39" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="40" placeholder="40" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="41" placeholder="41" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="42" placeholder="42" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="43" placeholder="43" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="44" placeholder="44" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="45" placeholder="45" />
+                    </div>
+                </div>
+                <div class="p_side">
+                    <div class="side">
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="46" placeholder="46" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="47" placeholder="47" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="48" placeholder="48" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="49" placeholder="49" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="50" placeholder="50" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="51" placeholder="51" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="52" placeholder="52" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="53" placeholder="53" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="54" placeholder="54" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="55" placeholder="55" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="56" placeholder="56" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="57" placeholder="57" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="58" placeholder="58" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="59" placeholder="59" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="60" placeholder="60" />
+                    </div>
+
+                    <div class="side">
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="61" placeholder="61" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="62" placeholder="62" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="63" placeholder="63" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="64" placeholder="64" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="65" placeholder="65" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="66" placeholder="66" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="67" placeholder="67" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="68" placeholder="68" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="69" placeholder="69" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="70" placeholder="70" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="71" placeholder="71" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="72" placeholder="72" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="73" placeholder="73" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="74" placeholder="74" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="75" placeholder="75" />
+                    </div>
+
+                    <div class="side">
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="76" placeholder="76" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="77" placeholder="77" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="78" placeholder="78" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="79" placeholder="79" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="80" placeholder="80" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="81" placeholder="81" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="82" placeholder="82" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="83" placeholder="83" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="84" placeholder="84" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="85" placeholder="85" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="86" placeholder="86" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="87" placeholder="87" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="88" placeholder="88" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="89" placeholder="89" />
+                        <input onchange="verify_answer(this)" maxlength="1" type="text" class="alternative" id="90" placeholder="90" />
+                    </div>
+                </div>
+            </div>
+            <a onclick="calculate()" id="calculate">Calculate</a>
+            <div>
+                <p>Matéria 1: <span id="subj1">0</span>/45</p>
+                <p>Matéria 2: <span id="subj2">0</span>/45</p>
+            </div>
+            <p>Total: <span id="tot">0</span>/90</p>
+        </div>
+        
+    </main>
+
+    <script>
+        var aside_opened = false;
+        var header_opened = false;
+        var selectedId = "";
+
+        async function carregarJSON() {
+            try {
+                const response = await fetch('answers.json');
+                const data = await response.json();
+                
+                if (data[selectedId]) {
+                    return data[selectedId];
+                } else {
+                    return "Erro ao carregar o JSON";
+                }
+            } catch (error) {
+                return "Erro ao carregar o JSON";
+            }
+        }
+
+        function toggleSubmenu(simuladoId) {
+            let submenu = document.getElementById(simuladoId);
+            submenu.classList.toggle("active");
+        }
+
+        function select_option(optId) {
+            selectedId = optId;
+            document.querySelectorAll(".option").forEach(opt => {
+                opt.style.backgroundColor = "#e3e3e3";
+            })
+            selected_option = document.getElementById(selectedId);
+            selected_option.style.backgroundColor = "#d1d1d1";
+            document.getElementById("alert").remove()
+            document.getElementById("corrector").style.display = "flex"
+        }
+        
+        function verify_answer(alternative) {
+            if (!["A", "B", "C", "D", "E"].includes(alternative.value.toUpperCase()) && alternative.value != "") {
+                alternative.style.borderColor = "red";
+                alternative.style.boxShadow = "0 0 0 2px red";
+                alternative.value = "";
+                alert("Use A, B, C, D ou E");
+            } else if (alternative.value != "") {
+                alternative.style.borderColor = "#4a90e2";
+                alternative.style.boxShadow = "0 0 0 2px #4a90e2";
+            } else {
+                alternative.style.borderColor = "";
+                alternative.style.boxShadow = "";
+            }
+        }
+
+        async function calculate() {
+            let its_filled = true;
+            let subj1 = 0;
+            let subj2 = 0;
+
+            for (let i = 1; i <= 90; i++) {
+                if (!["A","B","C","D","E"].includes(document.getElementById(i).value.toUpperCase())) {
+                    its_filled = false
+                }
+            }
+            if (its_filled){
+                data = await carregarJSON()
+                if (data == "Erro ao carregar o JSON"){
+                    alert("Erro ao carregar o JSON")
+                } else {
+                    for (let i = 1; i <= 90; i++) {
+                        let alternative = document.getElementById(i)
+                        if (data[i - 1] == alternative.value.toUpperCase()){
+                            if (i <= 45) {
+                                subj1 += 1;
+                            } else {
+                                subj2 += 1
+                            }
+                            alternative.style.boxShadow = "0 0 0 2px green"
+                            alternative.style.borderColor = "green"
+                        } else {
+                            alternative.style.borderColor = "red"
+                            alternative.style.boxShadow = "0 0 0 2px red"
+                            
+                            alternative.maxLenght = 3
+                            alternative.value = `${alternative.value}>${data[i-1]}`
+                            alternative.disable = true
+                        }
+                    }
+                    document.getElementById("subj1").innerHTML = subj1
+                    document.getElementById("subj2").innerHTML = subj2
+                    document.getElementById("tot").innerHTML = subj1 + subj2
+                }
+            } else{
+                alert("Preencha todas questões")
+            }
+        }
+    </script>
+    </body>
+</html>
