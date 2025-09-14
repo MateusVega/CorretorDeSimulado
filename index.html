@@ -227,8 +227,12 @@
             })
             selected_option = document.getElementById(selectedId);
             selected_option.style.backgroundColor = "#d1d1d1";
-            document.getElementById("alert").remove()
-            document.getElementById("corrector").style.display = "flex"
+            try {
+                document.getElementById("alert").remove()
+                document.getElementById("corrector").style.display = "flex"
+            } catch(err) {
+                console.log("Already have remove 'alert'")
+            }
 
             fill_table()
         }
